@@ -1,0 +1,121 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    
+    
+    
+    
+
+    <!-- Top Title -->
+    <TextView
+    android:id="@+id/topTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="All editing options"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:padding="16dp" />
+
+    <!-- Scrollable Content -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/allControls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- ========== LIGHT SECTION ========== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Light"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:paddingVertical="8dp" />
+
+            <!-- Exposure -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutExposure" android:tag="Exposure" />
+
+            <!-- Brightness -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutBrightness" android:tag="Brightness" />
+
+            <!-- Contrast -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutContrast" android:tag="Contrast" />
+
+            <!-- Shadow -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutShadow" android:tag="Shadow" />
+
+            <!-- Highlights -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutHighlights" android:tag="Highlights" />
+
+            <!-- ========== COLOR SECTION ========== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Color"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:paddingVertical="8dp" />
+
+            <!-- Temperature -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutTemperature" android:tag="Temperature" />
+
+            <!-- Tint -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutTint" android:tag="Tint" />
+
+            <!-- Saturation -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutSaturation" android:tag="Saturation" />
+
+            <!-- Vibrance -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutVibrance" android:tag="Vibrance" />
+
+            <!-- ========== EFFECTS SECTION ========== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Effects"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:paddingVertical="8dp" />
+
+            <!-- Sharpen -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutSharpen" android:tag="Sharpen" />
+
+            <!-- Vignette -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutVignette" android:tag="Vignette" />
+
+            <!-- Gamma -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutGamma" android:tag="Gamma" />
+
+            <!-- Pixelation -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutPixelation" android:tag="Pixelation" />
+
+            <!-- Kuwahara -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutKuwahara" android:tag="Kuwahara" />
+
+            <!-- Emboss -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutEmboss" android:tag="Emboss" />
+
+            <!-- Crosshatch -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutCrosshatch" android:tag="Crosshatch" />
+
+            <!-- Threshold -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutThreshold" android:tag="Threshold" />
+
+            <!-- Swirl -->
+            <include layout="@layout/item_slider" android:id="@+id/layoutSwirl" android:tag="Swirl" />
+
+            <!-- Sketch -->
+            <include layout="@layout/item_switch" android:id="@+id/layoutSketch" android:tag="Sketch" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    
+</LinearLayout>

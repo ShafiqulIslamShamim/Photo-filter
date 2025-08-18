@@ -4,19 +4,36 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical">
-    
+
     <com.google.android.material.appbar.MaterialToolbar
     android:id="@+id/topAppBar"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    app:navigationIcon="@drawable/arrow_left_alt_24px" />
+    app:navigationIcon="@drawable/arrow_left_alt_24px"
+    app:menu="@menu/top_app_menu"/>
 
-    <ImageView
-        android:id="@+id/imagePreview"
+    <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1"
-        android:scaleType="fitCenter" />
+        android:layout_weight="1">
+
+        <!-- Original (plain ImageView) -->
+        <ImageView
+    android:id="@+id/originalView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:adjustViewBounds="true"
+    android:scaleType="fitCenter"
+    android:visibility="gone" />
+
+        <!-- Filtered (GPUImageView for filters) -->
+        <jp.co.cyberagent.android.gpuimage.GPUImageView
+    android:id="@+id/filteredView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scaleType="fitCenter"
+    android:visibility="visible" />
+    </FrameLayout>
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottom_navigation"
