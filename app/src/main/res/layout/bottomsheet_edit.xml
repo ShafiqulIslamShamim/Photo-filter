@@ -1,7 +1,9 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical">
+<LinearLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:orientation="vertical"
+>
     
     
     
@@ -10,110 +12,392 @@
     <!-- Top Title -->
     <TextView
     android:id="@+id/topTitle"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="All editing options"
-        android:textStyle="bold"
-        android:textSize="20sp"
-        android:padding="16dp" />
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="All editing options"
+    android:textStyle="bold"
+    android:textSize="20sp"
+    android:padding="16dp"
+  />
 
     <!-- Scrollable Content -->
     <androidx.core.widget.NestedScrollView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:fillViewport="true">
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:fillViewport="true"
+  >
 
         <LinearLayout
-            android:id="@+id/allControls"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp">
+      android:id="@+id/allControls"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:padding="16dp"
+    >
 
             <!-- ========== LIGHT SECTION ========== -->
             <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Light"
-                android:textStyle="bold"
-                android:textSize="18sp"
-                android:paddingVertical="8dp" />
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Light"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingVertical="8dp"
+      />
 
             <!-- Exposure -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutExposure" android:tag="Exposure" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutExposure"
+        android:tag="Exposure"
+      />
 
             <!-- Brightness -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutBrightness" android:tag="Brightness" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutBrightness"
+        android:tag="Brightness"
+      />
 
             <!-- Contrast -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutContrast" android:tag="Contrast" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutContrast"
+        android:tag="Contrast"
+      />
 
             <!-- Shadow -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutShadow" android:tag="Shadow" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutShadow"
+        android:tag="Shadow"
+      />
 
             <!-- Highlights -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutHighlights" android:tag="Highlights" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutHighlights"
+        android:tag="Highlights"
+      />
 
             <!-- ========== COLOR SECTION ========== -->
             <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Color"
-                android:textStyle="bold"
-                android:textSize="18sp"
-                android:paddingVertical="8dp" />
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Color"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingVertical="8dp"
+      />
 
             <!-- Temperature -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutTemperature" android:tag="Temperature" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutTemperature"
+        android:tag="Temperature"
+      />
 
             <!-- Tint -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutTint" android:tag="Tint" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutTint"
+        android:tag="Tint"
+      />
 
             <!-- Saturation -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutSaturation" android:tag="Saturation" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutSaturation"
+        android:tag="Saturation"
+      />
 
             <!-- Vibrance -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutVibrance" android:tag="Vibrance" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutVibrance"
+        android:tag="Vibrance"
+      />
 
             <!-- ========== EFFECTS SECTION ========== -->
             <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Effects"
-                android:textStyle="bold"
-                android:textSize="18sp"
-                android:paddingVertical="8dp" />
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Effects"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingVertical="8dp"
+      />
 
             <!-- Sharpen -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutSharpen" android:tag="Sharpen" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutSharpen"
+        android:tag="Sharpen"
+      />
 
             <!-- Vignette -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutVignette" android:tag="Vignette" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutVignette"
+        android:tag="Vignette"
+      />
 
             <!-- Gamma -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutGamma" android:tag="Gamma" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutGamma"
+        android:tag="Gamma"
+      />
 
             <!-- Pixelation -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutPixelation" android:tag="Pixelation" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutPixelation"
+        android:tag="Pixelation"
+      />
 
             <!-- Kuwahara -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutKuwahara" android:tag="Kuwahara" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutKuwahara"
+        android:tag="Kuwahara"
+      />
 
             <!-- Emboss -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutEmboss" android:tag="Emboss" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutEmboss"
+        android:tag="Emboss"
+      />
 
             <!-- Crosshatch -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutCrosshatch" android:tag="Crosshatch" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutCrosshatch"
+        android:tag="Crosshatch"
+      />
 
             <!-- Threshold -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutThreshold" android:tag="Threshold" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutThreshold"
+        android:tag="Threshold"
+      />
 
             <!-- Swirl -->
-            <include layout="@layout/item_slider" android:id="@+id/layoutSwirl" android:tag="Swirl" />
+            <include
+        layout="@layout/item_slider"
+        android:id="@+id/layoutSwirl"
+        android:tag="Swirl"
+      />
 
             <!-- Sketch -->
-            <include layout="@layout/item_switch" android:id="@+id/layoutSketch" android:tag="Sketch" />
+            <include
+        layout="@layout/item_switch"
+        android:id="@+id/layoutSketch"
+        android:tag="Sketch"
+      />
+            
+            
+            <!-- ========== COLOR TONE SECTION ========== -->
+<TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Color Tone"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingVertical="8dp"
+      />
+
+<!-- Color Tone Row -->
+<LinearLayout
+        android:id="@+id/layoutColorTone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingVertical="8dp"
+      >
+
+    <!-- Color Selection Row -->
+    <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:gravity="center"
+          android:orientation="horizontal"
+          android:layout_marginBottom="8dp"
+        >
+
+        <!-- Color buttons (customizable with drawable backgrounds) -->
+        <ImageView
+            android:id="@+id/colorRed"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_red"
+          />
+
+        <ImageView
+            android:id="@+id/colorOrange"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_orange"
+          />
+
+        <ImageView
+            android:id="@+id/colorYellow"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_yellow"
+          />
+
+        <ImageView
+            android:id="@+id/colorGreen"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_green"
+          />
+
+        <ImageView
+            android:id="@+id/colorBlue"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_blue"
+          />
+
+        <ImageView
+            android:id="@+id/colorPurple"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_purple"
+          />
+    </LinearLayout>
+
+    <!-- Intensity Slider -->
+    <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="horizontal"
+          android:gravity="center_vertical"
+        >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Intensity"
+            android:textSize="16sp"
+            android:layout_marginEnd="8dp"
+          />
+
+        <SeekBar
+            android:id="@+id/seekColorTone"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+          />
+            
+        <TextView
+            android:id="@+id/ColorToneTxtValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="0.00"
+            android:textSize="14sp"
+          />
+
+        <Button
+            android:id="@+id/btnColorToneReset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:layout_marginStart="8dp"
+          />
+    </LinearLayout>
+</LinearLayout>
+
+
+<!-- ========== TONE CURVE SECTION ========== -->
+<TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tone Curve"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingVertical="8dp"
+      />
+
+<LinearLayout
+        android:id="@+id/layoutToneCurve"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingVertical="8dp"
+      >
+
+    <com.editor.photofilter.ui.ToneCurveView
+          android:id="@+id/toneCurveView"
+          android:layout_width="match_parent"
+          android:layout_height="300dp"
+        />
+        
+        <Button
+          android:id="@+id/toneCurveReset"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Reset"
+          android:layout_gravity="center_horizontal"
+          android:padding="8dp"
+          android:layout_marginTop="8dp"
+        />
+
+    <!-- Channel Selection Row -->
+    <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:gravity="center"
+          android:orientation="horizontal"
+          android:layout_marginTop="8dp"
+        >
+
+        <ImageView
+            android:id="@+id/ToneRgb"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_white"
+          />
+
+        <ImageView
+            android:id="@+id/ToneRed"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_red"
+          />
+
+        <ImageView
+            android:id="@+id/ToneGreen"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_green"
+          />
+
+        <ImageView
+            android:id="@+id/ToneBlue"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/color_circle_blue"
+          />
+    </LinearLayout>
+</LinearLayout>
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

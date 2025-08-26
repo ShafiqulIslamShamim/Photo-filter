@@ -1,0 +1,47 @@
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+>
+
+    <item
+    android:id="@+id/action_video_compare"
+    android:title="Compare"
+    app:showAsAction="always"
+    app:actionLayout="@layout/menu_card_compare"
+  />
+        
+        <item
+    android:id="@+id/spacervideo2"
+    android:title=""
+    app:showAsAction="always"
+    app:actionLayout="@layout/menu_spacer"
+  />
+        
+    <item
+    android:id="@+id/action_video_reset"
+    android:title="Reset"
+    app:showAsAction="always"
+    app:actionLayout="@layout/menu_card_reset"
+  />
+        
+        <item
+    android:id="@+id/spacervideo1"
+    android:title=""
+    app:showAsAction="always"
+    app:actionLayout="@layout/menu_spacer"
+  />
+    
+    <item
+    android:id="@+id/action_video_save"
+    android:title="Save"
+    app:showAsAction="always"
+    app:actionLayout="@layout/menu_card_save"
+  />
+        
+        <item
+    android:id="@+id/spacervideo3"
+    android:title=""
+    app:showAsAction="always"
+    app:actionLayout="@layout/menu_spacer"
+  />
+</menu>
