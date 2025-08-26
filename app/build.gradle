@@ -51,7 +51,5 @@ dependencies {
 
     // GPUVideo (Daasuu’s library – video filters, composer, GPUPlayerView)
     implementation 'com.github.MasayukiSuda:GPUVideo-android:v0.1.2'
-
-    // AndroidX + Material (already likely in your project)
     implementation "androidx.appcompat:appcompat:1.7.0"
 }
